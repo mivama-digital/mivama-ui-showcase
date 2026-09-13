@@ -73,7 +73,7 @@ export function ShowcaseShell({ children }: { children: React.ReactNode }) {
 
           <nav
             aria-label="Component pages"
-            className="col-span-2 row-start-2 md:col-span-1 md:col-start-2 md:row-start-1 flex items-center gap-1 overflow-x-auto [scrollbar-width:none] py-1.5 md:py-0 border-t border-border/30 md:border-t-0 min-w-0"
+            className="col-span-2 row-start-2 md:col-span-1 md:col-start-2 md:row-start-1 flex items-center gap-1 overflow-x-auto [scrollbar-width:none] py-1.5 md:py-0 min-w-0"
           >
             {componentPages.map((page) => {
               const isActive = pathname === page.href;

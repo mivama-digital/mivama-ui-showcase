@@ -9,11 +9,17 @@ export default function HomePage() {
     <main>
       <header className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-8 items-end p-6 md:p-16 border-b border-border min-h-[min(550px,50vh)]">
         <div>
+          <div className="flex items-center gap-2 mb-3">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-accent text-accent-foreground border border-border/80">
+              <span className="size-1.5 rounded-full bg-primary" />
+              Midnight · Cyan · Azure
+            </span>
+          </div>
           <span className="text-xs font-medium tracking-widest text-muted-foreground uppercase">
             Mivama design engineering / component index
           </span>
           <Typography variant="h1" className="text-4xl font-extrabold tracking-tight lg:text-5xl mt-2">
-            UI <span>component</span><br />field guide.
+            UI <span className="bg-gradient-to-r from-[#22D3EE] to-[#3B82F6] bg-clip-text text-transparent">component</span><br />field guide.
           </Typography>
         </div>
         <div className="max-w-[280px] text-muted-foreground text-sm leading-relaxed">
