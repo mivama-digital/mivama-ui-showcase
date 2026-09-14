@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { Typography } from "@mivama/ui";
+import { Typography } from "@mivabyte/ui";
 
 import { componentPages } from "./_components/showcase-pages";
 
@@ -16,7 +16,7 @@ export default function HomePage() {
             </span>
           </div>
           <span className="text-xs font-medium tracking-widest text-muted-foreground uppercase">
-            Mivama design engineering / component index
+            Mivabyte design engineering / component index
           </span>
           <Typography variant="h1" className="text-4xl font-extrabold tracking-tight lg:text-5xl mt-2">
             UI <span className="bg-gradient-to-r from-[#22D3EE] to-[#3B82F6] bg-clip-text text-transparent">component</span><br />field guide.
@@ -24,7 +24,7 @@ export default function HomePage() {
         </div>
         <div className="max-w-[280px] text-muted-foreground text-sm leading-relaxed">
           <strong className="block text-4xl font-bold text-foreground mb-1">65</strong>
-          official shadcn component modules from the verified <code>@mivama-digital/ui</code> package.
+          official shadcn component modules from the verified <code>@mivabyte/ui</code> package.
         </div>
       </header>
 

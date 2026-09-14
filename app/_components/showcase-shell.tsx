@@ -2,15 +2,15 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Button } from "@mivama/ui";
+import { Button } from "@mivabyte/ui";
 import { Layers, Moon, Sun } from "lucide-react";
 import { useEffect, useSyncExternalStore } from "react";
 
 import { componentPages } from "./showcase-pages";
 
 function subscribeTheme(onChange: () => void) {
-  window.addEventListener("mivama-theme-change", onChange);
-  return () => window.removeEventListener("mivama-theme-change", onChange);
+  window.addEventListener("mivabyte-theme-change", onChange);
+  return () => window.removeEventListener("mivabyte-theme-change", onChange);
 }
 
 function getThemeSnapshot() {
@@ -20,8 +20,8 @@ function getThemeSnapshot() {
 function toggleTheme() {
   const nextDark = !document.documentElement.classList.contains("dark");
   document.documentElement.classList.toggle("dark", nextDark);
-  localStorage.setItem("mivama-theme", nextDark ? "dark" : "light");
-  window.dispatchEvent(new Event("mivama-theme-change"));
+  localStorage.setItem("mivabyte-theme", nextDark ? "dark" : "light");
+  window.dispatchEvent(new Event("mivabyte-theme-change"));
 }
 
 export function ShowcaseShell({ children }: { children: React.ReactNode }) {
@@ -50,7 +50,7 @@ export function ShowcaseShell({ children }: { children: React.ReactNode }) {
             <div className="flex size-7 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-xs">
               <Layers className="size-4" />
             </div>
-            <span className="font-semibold text-sm">Mivama UI</span>
+            <span className="font-semibold text-sm">Mivabyte UI</span>
             <span className="inline-flex items-center rounded-full border border-border px-2 py-0.5 text-[10px] font-medium text-muted-foreground bg-muted/40">
               Showcase
             </span>
@@ -99,7 +99,7 @@ export function ShowcaseShell({ children }: { children: React.ReactNode }) {
         {children}
       </div>
       <footer className="flex flex-col md:flex-row justify-between gap-4 py-8 px-4 md:px-8 text-xs text-muted-foreground border-t border-border mt-12">
-        <span>@mivama/ui · installed package exports</span>
+        <span>@mivabyte/ui · installed package exports</span>
         <span>Multi-page component and state reference.</span>
       </footer>
     </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import { Badge, Button, ButtonGroup, Separator, Toggle, ToggleGroup, ToggleGroupItem } from "@mivama/ui";
+import { Badge, Button, ButtonGroup, Separator, Toggle, ToggleGroup, ToggleGroupItem } from "@mivabyte/ui";
 import { ArrowRight, Bold, Bookmark, Check, Italic, Settings, Underline } from "lucide-react";
 import Link from "next/link";
 

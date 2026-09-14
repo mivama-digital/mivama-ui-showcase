@@ -1,7 +1,7 @@
 "use client";
 
 import { cloneElement, useId, type ReactElement, type ReactNode } from "react";
-import { Card, Field, FieldError, FieldLabel, Typography } from "@mivama/ui";
+import { Card, Field, FieldError, FieldLabel, Typography } from "@mivabyte/ui";
 
 export function PageIntro({ eyebrow, title, description, count }: {
   eyebrow: string;

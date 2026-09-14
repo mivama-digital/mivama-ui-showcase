@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "@mivama/ui/styles.css";
+@import "@mivabyte/ui/styles.css";
 
-@source "../node_modules/@mivama/ui/dist";
+@source "../node_modules/@mivabyte/ui/dist";
 

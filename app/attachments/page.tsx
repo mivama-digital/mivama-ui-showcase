@@ -1,6 +1,6 @@
 "use client";
 
-import { AspectRatio, Attachment, Badge, Button } from "@mivama/ui";
+import { AspectRatio, Attachment, Badge, Button } from "@mivabyte/ui";
 import {
   Archive,
   CheckCircle2,
@@ -165,7 +165,7 @@ export default function AttachmentsPage() {
                   <div className="z-10 flex items-end justify-between">
                     <div>
                       <div className="text-sm font-semibold tracking-tight text-white">Design System Overview</div>
-                      <p className="text-xs text-white/70">Mivama component library architecture</p>
+                      <p className="text-xs text-white/70">Mivabyte component library architecture</p>
                     </div>
                     <span className="text-xs font-mono text-white/80 bg-black/40 px-2 py-0.5 rounded-sm">
                       12:48
