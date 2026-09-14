@@ -1,4 +1,4 @@
-import { Badge, Button, Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle, Switch } from "@mivama/ui";
+import { Badge, Button, Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle, Switch } from "@mivabyte/ui";
 import { BookOpen, Layers, Sparkles } from "lucide-react";
 
 import { PageIntro, Section } from "../_components/showcase";
@@ -8,7 +8,7 @@ const themes = ["product", "editorial", "portal"] as const;
 const densities = ["comfortable", "compact"] as const;
 
 const brandColors = [
-  { name: "Mivama Main", hex: "#0A8EC3", role: "Core Brand / Primary Action", class: "bg-[#0A8EC3] text-[#F8FAFC]" },
+  { name: "Mivabyte Main", hex: "#0A8EC3", role: "Core Brand / Primary Action", class: "bg-[#0A8EC3] text-[#F8FAFC]" },
   { name: "Midnight", hex: "#080D18", role: "Dark Canvas Background", class: "bg-[#080D18] text-[#F8FAFC]" },
   { name: "Midnight Surface", hex: "#111827", role: "Dark Cards & Overlays", class: "bg-[#111827] text-[#F8FAFC]" },
   { name: "Cyan", hex: "#22D3EE", role: "Primary Interactive Accent", class: "bg-[#22D3EE] text-[#080D18]" },
@@ -27,16 +27,16 @@ export default function ThemesPage() {
     <main>
       <PageIntro
         eyebrow="Identity / Brand System"
-        title="Mivama Design Identity"
+        title="Mivabyte Design Identity"
         count="Midnight · Cyan · Azure"
-        description="A recognizable Mivama-branded visual identity built on the precision of shadcn/ui. Semantic tokens map directly to Midnight surfaces, Cyan interactions, and Azure supporting accents."
+        description="A recognizable Mivabyte-branded visual identity built on the precision of shadcn/ui. Semantic tokens map directly to Midnight surfaces, Cyan interactions, and Azure supporting accents."
       />
       <div className="px-4 md:px-12 py-4 pb-16 space-y-10">
         {/* Brand System Section */}
         <Section
           index="V3.0"
           title="Canonical brand palette"
-          description="The Mivama hierarchy: Midnight canvas, Mivama Main (#0A8EC3) core brand actions, Cyan (#22D3EE) interactions, and Azure (#3B82F6) supporting depth."
+          description="The Mivabyte hierarchy: Midnight canvas, Mivabyte Main (#0A8EC3) core brand actions, Cyan (#22D3EE) interactions, and Azure (#3B82F6) supporting depth."
         >
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
             {brandColors.map((color) => (
@@ -65,16 +65,16 @@ export default function ThemesPage() {
         {/* Live Light vs Dark Preview */}
         <Section
           index="V3.1"
-          title="Mivama Light & Dark comparison"
-          description="Visual parity across interaction states: primary actions in Mivama Main (#0A8EC3), neutral secondary surfaces, and clean focus rings."
+          title="Mivabyte Light & Dark comparison"
+          description="Visual parity across interaction states: primary actions in Mivabyte Main (#0A8EC3), neutral secondary surfaces, and clean focus rings."
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Mivama Light Preview */}
+            {/* Mivabyte Light Preview */}
             <div className="p-6 rounded-xl border border-[#CBD5E1] bg-[#F7F8FA] text-[#080D18] shadow-sm space-y-4">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   <span className="size-2.5 rounded-full bg-[#0A8EC3]" />
-                  <span className="font-bold text-sm tracking-tight text-[#080D18]">Mivama Light</span>
+                  <span className="font-bold text-sm tracking-tight text-[#080D18]">Mivabyte Light</span>
                 </div>
                 <Badge variant="outline" className="text-[10px] font-mono border-[#CBD5E1] text-[#080D18] bg-white">
                   Canvas: #F7F8FA
@@ -84,7 +84,7 @@ export default function ThemesPage() {
                 <CardHeader className="space-y-1 pb-3">
                   <CardTitle className="text-base font-semibold text-[#080D18]">Workspace Overview</CardTitle>
                   <CardDescription className="text-xs text-[#64748B]">
-                    Mivama Main (#0A8EC3) delivers accessible contrast on dark & light surfaces.
+                    Mivabyte Main (#0A8EC3) delivers accessible contrast on dark & light surfaces.
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-3 text-xs">
@@ -107,12 +107,12 @@ export default function ThemesPage() {
               </Card>
             </div>
 
-            {/* Mivama Dark Preview */}
+            {/* Mivabyte Dark Preview */}
             <div className="p-6 rounded-xl border border-[#1E293B] bg-[#080D18] text-[#F8FAFC] shadow-sm space-y-4">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   <span className="size-2.5 rounded-full bg-[#0A8EC3]" />
-                  <span className="font-bold text-sm tracking-tight text-[#F8FAFC]">Mivama Dark</span>
+                  <span className="font-bold text-sm tracking-tight text-[#F8FAFC]">Mivabyte Dark</span>
                 </div>
                 <Badge variant="outline" className="text-[10px] font-mono border-[#1E293B] text-[#F8FAFC] bg-[#111827]">
                   Canvas: #080D18
@@ -122,7 +122,7 @@ export default function ThemesPage() {
                 <CardHeader className="space-y-1 pb-3">
                   <CardTitle className="text-base font-semibold text-[#F8FAFC]">Technical Control Plane</CardTitle>
                   <CardDescription className="text-xs text-[#94A3B8]">
-                    Midnight Surface (#111827) provides deep technical elevation, anchored by Mivama Main (#0A8EC3) actions and Cyan (#22D3EE) accents.
+                    Midnight Surface (#111827) provides deep technical elevation, anchored by Mivabyte Main (#0A8EC3) actions and Cyan (#22D3EE) accents.
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-3 text-xs">
@@ -156,7 +156,7 @@ export default function ThemesPage() {
           <div className="grid gap-4 p-6 border border-border rounded-xl bg-card shadow-xs">
             <ThemeControls />
             <code className="overflow-x-auto p-3.5 rounded-lg bg-muted text-xs font-mono block border border-border/60">
-              {'<html data-mivama-theme="product" data-density="comfortable">'}
+              {'<html data-mivabyte-theme="product" data-density="comfortable">'}
             </code>
             <p className="text-xs text-muted-foreground leading-relaxed m-0">
               Keep <code>className=&quot;dark&quot;</code> independent. Because the contract lives on{" "}
@@ -176,7 +176,7 @@ export default function ThemesPage() {
                 <article
                   className="min-w-0 p-5 border border-border rounded-xl bg-background text-foreground shadow-xs transition-shadow hover:shadow-md"
                   data-density={density}
-                  data-mivama-theme={theme}
+                  data-mivabyte-theme={theme}
                   key={`${theme}-${density}`}
                 >
                   <div className="flex justify-between items-center gap-4 mb-4 text-xs font-semibold capitalize">

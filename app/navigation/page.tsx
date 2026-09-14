@@ -6,7 +6,7 @@ import {
   NavigationMenu, NavigationMenuContent, NavigationMenuItem, NavigationMenuLink, NavigationMenuList, NavigationMenuTrigger,
   Pagination, PaginationContent, PaginationEllipsis, PaginationItem, PaginationLink, PaginationNext, PaginationPrevious,
   Tabs, TabsContent, TabsList, TabsTrigger,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import { ChevronRight, Folder } from "lucide-react";
 import Link from "next/link";
 

@@ -31,7 +31,7 @@ import {
   Switch,
   Textarea,
   Button,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import { Search } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
@@ -65,7 +65,7 @@ export default function FormsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Panel name="Input / text states">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <Fixture label="Default"><Input defaultValue="Mivama Portal" /></Fixture>
+                <Fixture label="Default"><Input defaultValue="Mivabyte Portal" /></Fixture>
                 <Fixture label="Placeholder"><Input placeholder="Search projects..." type="search" /></Fixture>
                 <Fixture label="Required"><Input required placeholder="Required value" /></Fixture>
                 <Fixture label="Read only"><Input readOnly value="Locked value" /></Fixture>
@@ -272,13 +272,13 @@ export default function FormsPage() {
               <div className="space-y-5">
                 <Field className="space-y-1.5">
                   <FieldLabel htmlFor="workspace-name">Workspace name</FieldLabel>
-                  <Input id="workspace-name" defaultValue="Mivama Design" />
+                  <Input id="workspace-name" defaultValue="Mivabyte Design" />
                   <FieldDescription>Visible to everyone in your organization.</FieldDescription>
                 </Field>
                 <Separator />
                 <Field className="space-y-1.5">
                   <FieldLabel htmlFor="workspace-slug">Workspace slug</FieldLabel>
-                  <Input id="workspace-slug" aria-invalid defaultValue="mivama design" />
+                  <Input id="workspace-slug" aria-invalid defaultValue="mivabyte design" />
                   <FieldError>Use letters, numbers, and hyphens only.</FieldError>
                 </Field>
               </div>

@@ -1,24 +1,24 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { Label, NativeSelect } from "@mivama/ui";
+import { Label, NativeSelect } from "@mivabyte/ui";
 
 const themes = ["product", "editorial", "portal"] as const;
 const densities = ["comfortable", "compact"] as const;
 
 function subscribe(onChange: () => void) {
-  window.addEventListener("mivama-contract-change", onChange);
-  return () => window.removeEventListener("mivama-contract-change", onChange);
+  window.addEventListener("mivabyte-contract-change", onChange);
+  return () => window.removeEventListener("mivabyte-contract-change", onChange);
 }
 
 function getSnapshot() {
   const root = document.documentElement;
-  return `${root.dataset.mivamaTheme ?? "product"}:${root.dataset.density ?? "comfortable"}`;
+  return `${root.dataset.mivabyteTheme ?? "product"}:${root.dataset.density ?? "comfortable"}`;
 }
 
-function setContract(name: "mivamaTheme" | "density", value: string) {
+function setContract(name: "mivabyteTheme" | "density", value: string) {
   document.documentElement.dataset[name] = value;
-  window.dispatchEvent(new Event("mivama-contract-change"));
+  window.dispatchEvent(new Event("mivabyte-contract-change"));
 }
 
 export function ThemeControls() {
@@ -32,7 +32,7 @@ export function ThemeControls() {
           id="theme-select"
           className="h-9 px-3 capitalize"
           value={theme}
-          onChange={(event) => setContract("mivamaTheme", event.target.value)}
+          onChange={(event) => setContract("mivabyteTheme", event.target.value)}
         >
           {themes.map((value) => <option key={value} value={value}>{value}</option>)}
         </NativeSelect>

@@ -29,7 +29,7 @@ import {
   TooltipProvider,
   TooltipTrigger,
   useSidebar,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import { FileCode, Home, LayoutGrid, Search, Settings, Users } from "lucide-react";
 import Link from "next/link";
 
@@ -82,10 +82,10 @@ function LayoutPageContent() {
         <SidebarHeader>
           <SidebarMenu>
             <SidebarMenuItem>
-              <SidebarMenuButton size="lg" tooltip="Mivama OS" asChild>
-                <Link href="/layout" aria-label="Mivama OS home">
+              <SidebarMenuButton size="lg" tooltip="Mivabyte OS" asChild>
+                <Link href="/layout" aria-label="Mivabyte OS home">
                   <LayoutGrid />
-                  <span>Mivama OS</span>
+                  <span>Mivabyte OS</span>
                 </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>
@@ -367,7 +367,7 @@ function LayoutPageContent() {
                       { ver: "v3.0.4", date: "Jul 24", desc: "Updated Calendar and DatePicker react-day-picker integration." },
                       { ver: "v3.0.3", date: "Jul 18", desc: "Added strict aspect ratio calculation for widescreen media cards." },
                       { ver: "v3.0.2", date: "Jul 10", desc: "Implemented accessible accordion keyboard navigation." },
-                      { ver: "v3.0.0", date: "Jun 30", desc: "Initial release of Mivama UI Design System." },
+                      { ver: "v3.0.0", date: "Jun 30", desc: "Initial release of Mivabyte UI Design System." },
                     ].map((item, i) => (
                       <Link
                         key={i}
@@ -450,7 +450,7 @@ function LayoutPageContent() {
                         <Button variant="outline">Hover or focus for details</Button>
                       </TooltipTrigger>
                       <TooltipContent>
-                        <p className="m-0">Uses the shared Mivama portal and tooltip surface.</p>
+                        <p className="m-0">Uses the shared Mivabyte portal and tooltip surface.</p>
                       </TooltipContent>
                     </Tooltip>
                   </TooltipProvider>

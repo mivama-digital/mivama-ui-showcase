@@ -10,7 +10,7 @@ import {
   Message, MessageScroller,
   Separator,
   Typography,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import { ChevronDown, FileText, User } from "lucide-react";
 import { useState } from "react";
 
@@ -254,7 +254,7 @@ export default function ContentPage() {
             <Panel name="Accordion / single open">
               <Accordion type="single" collapsible defaultValue="item-1" className="w-full">
                 <AccordionItem value="item-1">
-                  <AccordionTrigger className="text-sm font-medium">What is @mivama-digital/ui?</AccordionTrigger>
+                  <AccordionTrigger className="text-sm font-medium">What is @mivabyte/ui?</AccordionTrigger>
                   <AccordionContent className="text-xs text-muted-foreground leading-relaxed">
                     A centrally maintained shadcn/ui distribution with design tokens and React primitives.
                   </AccordionContent>
@@ -285,7 +285,7 @@ export default function ContentPage() {
                   </div>
                   <div className="flex justify-between">
                     <span>Package scope:</span>
-                    <code className="font-mono text-foreground font-semibold">@mivama-digital</code>
+                    <code className="font-mono text-foreground font-semibold">@mivabyte</code>
                   </div>
                 </CollapsibleContent>
               </Collapsible>

@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const appRoot = join(root, "app");
-const uiPackagePath = join(root, "node_modules", "@mivama", "ui", "package.json");
+const uiPackagePath = join(root, "node_modules", "@mivabyte", "ui", "package.json");
 
 const ignoredExports = new Set([
   ".",
@@ -51,9 +51,9 @@ async function collectTsxFiles(directory) {
   return files;
 }
 
-function collectMivamaImports(source) {
+function collectMivabyteImports(source) {
   const imported = new Set();
-  const expression = /import\s*\{([^}]*)\}\s*from\s*["']@mivama(?:-digital)?\/ui(?:\/[^"']+)?["'];?/g;
+  const expression = /import\s*\{([^}]*)\}\s*from\s*["']@mivabyte(?:-digital)?\/ui(?:\/[^"']+)?["'];?/g;
 
   for (const match of source.matchAll(expression)) {
     for (const rawSpecifier of match[1].split(",")) {
@@ -77,7 +77,7 @@ const importedSymbols = new Set();
 
 for (const file of files) {
   const source = await readFile(file, "utf8");
-  for (const imported of collectMivamaImports(source)) {
+  for (const imported of collectMivabyteImports(source)) {
     importedSymbols.add(imported);
   }
 }
@@ -88,7 +88,7 @@ const missing = componentExports.filter((subpath) => {
 });
 
 if (missing.length > 0) {
-  console.error("Showcase coverage is missing @mivama/ui component families:");
+  console.error("Showcase coverage is missing @mivabyte/ui component families:");
   for (const subpath of missing) {
     console.error(`- ${subpath} (expected primary import: ${exportToPrimarySymbol(subpath)})`);
   }
@@ -96,4 +96,4 @@ if (missing.length > 0) {
   process.exit(1);
 }
 
-console.log(`Showcase covers all ${componentExports.length} visual @mivama/ui component exports.`);
+console.log(`Showcase covers all ${componentExports.length} visual @mivabyte/ui component exports.`);

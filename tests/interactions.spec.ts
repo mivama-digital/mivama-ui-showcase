@@ -4,13 +4,13 @@ test("theme and density controls update the document contract independently of d
   await page.goto("/themes");
   const root = page.locator("html");
 
-  await expect(root).toHaveAttribute("data-mivama-theme", "product");
+  await expect(root).toHaveAttribute("data-mivabyte-theme", "product");
   await expect(root).toHaveAttribute("data-density", "comfortable");
   await page.getByRole("button", { name: "Use dark theme" }).click();
   await page.getByRole("combobox", { name: "Theme", exact: true }).selectOption("editorial");
   await page.getByRole("combobox", { name: "Density", exact: true }).selectOption("compact");
 
-  await expect(root).toHaveAttribute("data-mivama-theme", "editorial");
+  await expect(root).toHaveAttribute("data-mivabyte-theme", "editorial");
   await expect(root).toHaveAttribute("data-density", "compact");
   await expect(root).toHaveClass(/dark/);
 });

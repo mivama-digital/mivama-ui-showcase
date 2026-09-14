@@ -32,6 +32,6 @@ export async function selectTheme(
   theme: (typeof themes)[number],
 ) {
   await page.addInitScript((selectedTheme) => {
-    localStorage.setItem("mivama-theme", selectedTheme);
+    localStorage.setItem("mivabyte-theme", selectedTheme);
   }, theme);
 }

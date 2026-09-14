@@ -40,7 +40,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import {
   Calculator,
   Calendar as CalendarIcon,
