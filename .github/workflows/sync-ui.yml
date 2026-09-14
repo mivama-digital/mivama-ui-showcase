@@ -1,4 +1,4 @@
-name: Sync latest Mivama UI
+name: Sync latest Mivabyte UI
 
 on:
   workflow_dispatch:

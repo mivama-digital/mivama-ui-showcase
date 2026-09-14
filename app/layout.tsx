@@ -3,7 +3,7 @@ import "./globals.css";
 import { ShowcaseShell } from "./_components/showcase-shell";
 
 export const metadata: Metadata = {
-  title: "Mivama UI Lab",
+  title: "Mivabyte UI Lab",
   description: "Interactive component catalog for @mivama/ui",
 };
 

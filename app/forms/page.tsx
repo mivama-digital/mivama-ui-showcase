@@ -27,7 +27,7 @@ export default function FormsPage() {
           <div className="demo-grid">
             <Panel name="Input / text states">
               <div className="field-grid">
-                <Fixture label="Default"><Input defaultValue="Mivama Portal" /></Fixture>
+                <Fixture label="Default"><Input defaultValue="Mivabyte Portal" /></Fixture>
                 <Fixture label="Placeholder"><Input placeholder="Search projects..." type="search" /></Fixture>
                 <Fixture label="Required"><Input required placeholder="Required value" /></Fixture>
                 <Fixture label="Read only"><Input readOnly value="Locked value" /></Fixture>
@@ -82,7 +82,7 @@ export default function FormsPage() {
             <Panel name="Field / complete composition">
               <Field>
                 <FieldLabel htmlFor="workspace-name">Workspace name</FieldLabel>
-                <Input id="workspace-name" defaultValue="Mivama Design" />
+                <Input id="workspace-name" defaultValue="Mivabyte Design" />
                 <FieldDescription>Visible to everyone in the workspace.</FieldDescription>
               </Field>
               <Separator className="spaced-separator" />

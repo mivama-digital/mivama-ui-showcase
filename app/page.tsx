@@ -9,7 +9,7 @@ export default function HomePage() {
     <main>
       <header className="lab-header home-header">
         <div>
-          <Eyebrow render={<span />} className="eyebrow">Mivama design engineering / component index</Eyebrow>
+          <Eyebrow render={<span />} className="eyebrow">Mivabyte design engineering / component index</Eyebrow>
           <Heading render={<h1 />} variant="display">UI <span>component</span><br />field guide.</Heading>
         </div>
         <div className="header-meta">

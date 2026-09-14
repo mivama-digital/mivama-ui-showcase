@@ -1,4 +1,4 @@
-# Mivama UI Showcase
+# Mivabyte UI Showcase
 
 Interactive component catalog and compatibility testbed for [`@mivama/ui`](https://github.com/mivama-digital/ui). The showcase is intentionally separate from product applications so UI changes can be reviewed in isolation before consumers adopt them.
 
@@ -49,7 +49,7 @@ The browser checks cover every route in both themes, opened overlay states, Axe 
 Two GitHub Actions workflows keep the repository aligned with `mivama-digital/ui`:
 
 - `CI` runs the full showcase verification for pull requests and pushes to `main`.
-- `Sync latest Mivama UI` checks `ui/main` every six hours. When the resolved UI commit changes, it refreshes `package-lock.json`, installs the new graph, runs lint, typecheck, react-doctor, and a production build, and only then commits the verified lock update to `main`.
+- `Sync latest Mivabyte UI` checks `ui/main` every six hours. When the resolved UI commit changes, it refreshes `package-lock.json`, installs the new graph, runs lint, typecheck, react-doctor, and a production build, and only then commits the verified lock update to `main`.
 
 This keeps normal installs reproducible while removing the old requirement for a sibling `mivama-ui-3.0.0.tgz` file.
 

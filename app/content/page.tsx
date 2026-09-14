@@ -41,7 +41,7 @@ export default function ContentPage() {
               </div>
             </Panel>
             <Panel name="Eyebrow / brand label">
-              <Eyebrow>Shared Mivama system</Eyebrow>
+              <Eyebrow>Shared Mivabyte system</Eyebrow>
             </Panel>
           </div>
         </Section>

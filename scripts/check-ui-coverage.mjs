@@ -46,7 +46,7 @@ async function collectTsxFiles(directory) {
   return files;
 }
 
-function collectMivamaImports(source) {
+function collectMivabyteImports(source) {
   const imported = new Set();
   const expression = /import\s*\{([\s\S]*?)\}\s*from\s*["']@mivama\/ui["'];?/g;
 
@@ -72,7 +72,7 @@ const importedSymbols = new Set();
 
 for (const file of files) {
   const source = await readFile(file, "utf8");
-  for (const imported of collectMivamaImports(source)) {
+  for (const imported of collectMivabyteImports(source)) {
     importedSymbols.add(imported);
   }
 }

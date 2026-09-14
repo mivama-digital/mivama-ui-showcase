@@ -41,7 +41,7 @@ export default function LayoutPage() {
       <Sidebar aria-label="Workspace sidebar" collapsible="icon" role="navigation">
         <SidebarHeader>
           <SidebarMenu>
-            <SidebarMenuItem><SidebarMenuButton size="lg" tooltip="Mivama OS" render={<Link href="/layout" aria-label="Mivama OS home" />}><LayoutGrid /><span>Mivama OS</span></SidebarMenuButton></SidebarMenuItem>
+            <SidebarMenuItem><SidebarMenuButton size="lg" tooltip="Mivabyte OS" render={<Link href="/layout" aria-label="Mivabyte OS home" />}><LayoutGrid /><span>Mivabyte OS</span></SidebarMenuButton></SidebarMenuItem>
           </SidebarMenu>
         </SidebarHeader>
         <SidebarContent>
@@ -93,7 +93,7 @@ export default function LayoutPage() {
                   <Container size="reading">
                     <div className="column">
                       <Badge variant="secondary">Reading container</Badge>
-                      <h3>One structural language across Mivama products</h3>
+                      <h3>One structural language across Mivabyte products</h3>
                       <p>Container owns width and gutters while Section owns vertical rhythm and surface tone.</p>
                     </div>
                   </Container>
@@ -138,7 +138,7 @@ export default function LayoutPage() {
                 <TooltipProvider>
                   <Tooltip>
                     <TooltipTrigger render={<Button variant="outline" />}>Hover or focus for details</TooltipTrigger>
-                    <TooltipContent>Uses the shared Mivama portal and tooltip surface.</TooltipContent>
+                    <TooltipContent>Uses the shared Mivabyte portal and tooltip surface.</TooltipContent>
                   </Tooltip>
                 </TooltipProvider>
               </Panel>

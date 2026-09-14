@@ -36,7 +36,7 @@ export function ShowcaseShell({ children }: { children: React.ReactNode }) {
     <div className="lab-shell">
       <a className="skip-link" href="#main-content">Skip to content</a>
       <nav className="site-nav" aria-label="Component pages">
-        <Link className="site-mark" href="/">Mivama UI</Link>
+        <Link className="site-mark" href="/">Mivabyte UI</Link>
         <div className="site-nav-links">
           {componentPages.map((page) => (
             <Link
