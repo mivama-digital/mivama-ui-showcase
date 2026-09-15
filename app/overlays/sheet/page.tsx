@@ -35,7 +35,7 @@ import {
   SheetTitle,
   SheetTrigger,
   Switch,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import {
   Activity,
   ArrowDown,

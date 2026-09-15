@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { Typography } from "@mivama/ui";
+import { Typography } from "@mivabyte/ui";
 
 import { componentPages } from "./_components/showcase-pages";
 
@@ -24,7 +24,7 @@ export default function HomePage() {
         </div>
         <div className="max-w-[280px] text-muted-foreground text-sm leading-relaxed">
           <strong className="block text-4xl font-bold text-foreground mb-1">65</strong>
-          official shadcn component modules from the verified <code>@mivama-digital/ui</code> package.
+          official shadcn component modules from the verified <code>@mivabyte/ui</code> package.
         </div>
       </header>
 

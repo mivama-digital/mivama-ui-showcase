@@ -1,6 +1,6 @@
 "use client";
 
-import { AspectRatio, Attachment, Badge, Button } from "@mivama/ui";
+import { AspectRatio, Attachment, Badge, Button, Container } from "@mivabyte/ui";
 import {
   Archive,
   CheckCircle2,
@@ -24,13 +24,17 @@ export default function AttachmentsPage() {
         count="2 families"
         description="File attachment containers, status cards, and aspect-ratio media wrappers."
       />
-      <div className="px-4 md:px-12 py-4 pb-16">
+      <Container
+        gutter={false}
+        size="wide"
+        className="px-4 py-8 sm:px-6 md:px-12 md:py-12"
+      >
         <Section
           index="08.1"
           title="Attachment"
           description="Flexible attachment containers with metadata and download triggers."
         >
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             <Panel name="Attachment / document card" surface="canvas">
               <div className="w-full max-w-md mx-auto space-y-3">
                 <Attachment className="items-center justify-between p-4 shadow-xs">
@@ -141,11 +145,11 @@ export default function AttachmentsPage() {
           title="Aspect Ratio"
           description="Responsive containers maintaining strict proportion ratios."
         >
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             <Panel name="AspectRatio / 16:9 widescreen" surface="canvas">
               <div className="w-full max-w-lg mx-auto overflow-hidden rounded-xl border border-border shadow-sm bg-background">
-                <AspectRatio ratio={16 / 9} className="relative group bg-gradient-to-tr from-slate-900 via-indigo-950 to-slate-900 flex flex-col justify-between p-6 text-white overflow-hidden">
-                  <div className="flex items-center justify-between z-10">
+                <AspectRatio ratio={16 / 9} className="relative group flex flex-col justify-between overflow-hidden bg-gradient-to-tr from-slate-900 via-indigo-950 to-slate-900 p-4 text-white sm:p-6">
+                  <div className="z-10 flex items-center justify-between gap-3">
                     <Badge className="bg-white/20 hover:bg-white/30 text-white border-0 backdrop-blur-xs font-mono text-[11px]">
                       16:9 Widescreen
                     </Badge>
@@ -179,25 +183,27 @@ export default function AttachmentsPage() {
 
             <Panel name="AspectRatio / 4:3 standard" surface="canvas">
               <div className="w-full max-w-md mx-auto overflow-hidden rounded-xl border border-border shadow-sm bg-background">
-                <AspectRatio ratio={4 / 3} className="relative group bg-gradient-to-br from-muted via-accent/30 to-muted flex flex-col justify-between p-6 overflow-hidden">
-                  <div className="flex items-center justify-between z-10">
+                <AspectRatio ratio={4 / 3} className="relative group flex flex-col overflow-hidden bg-gradient-to-br from-muted via-accent/30 to-muted p-4 sm:p-6">
+                  <div className="z-10 flex items-center justify-between gap-3">
                     <Badge variant="outline" className="font-mono text-[11px] bg-background/80 backdrop-blur-xs">
                       4:3 Standard
                     </Badge>
                     <span className="text-xs text-muted-foreground font-medium">Card Graphic</span>
                   </div>
 
-                  <div className="flex flex-col items-center justify-center text-center z-10 my-auto">
-                    <div className="size-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-3">
-                      <ImageIcon className="size-7" />
+                  <div className="z-10 flex flex-1 items-center justify-center px-4 py-6 text-center">
+                    <div className="flex max-w-xs flex-col items-center gap-3">
+                      <div className="flex size-14 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                        <ImageIcon className="size-7" />
+                      </div>
+                      <div className="text-sm font-semibold text-foreground">Marketing Feature Display</div>
+                      <p className="text-xs text-muted-foreground">
+                        Balanced proportions for tablet grids and multi-column article features.
+                      </p>
                     </div>
-                    <div className="text-sm font-semibold text-foreground">Marketing Feature Display</div>
-                    <p className="text-xs text-muted-foreground max-w-xs mt-1">
-                      Balanced proportions for tablet grids and multi-column article features.
-                    </p>
                   </div>
 
-                  <div className="z-10 flex items-center justify-between text-xs text-muted-foreground pt-2 border-t border-border/60">
+                  <div className="z-10 flex items-center justify-between border-t border-border/60 pt-3 text-xs text-muted-foreground">
                     <span>Resolution: 1024 × 768</span>
                     <span className="font-mono">Ratio 1.33:1</span>
                   </div>
@@ -206,8 +212,7 @@ export default function AttachmentsPage() {
             </Panel>
           </div>
         </Section>
-      </div>
+      </Container>
     </main>
   );
 }
-

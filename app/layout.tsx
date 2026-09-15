@@ -4,7 +4,7 @@ import { ShowcaseShell } from "./_components/showcase-shell";
 
 export const metadata: Metadata = {
   title: "Mivama UI Lab",
-  description: "Interactive component catalog for @mivama/ui",
+  description: "Interactive component catalog for @mivabyte/ui",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

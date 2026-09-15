@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Button } from "@mivama/ui";
+import { Button } from "@mivabyte/ui";
 import { Layers, Moon, Sun } from "lucide-react";
 import { useEffect, useSyncExternalStore } from "react";
 
@@ -99,7 +99,7 @@ export function ShowcaseShell({ children }: { children: React.ReactNode }) {
         {children}
       </div>
       <footer className="flex flex-col md:flex-row justify-between gap-4 py-8 px-4 md:px-8 text-xs text-muted-foreground border-t border-border mt-12">
-        <span>@mivama/ui · installed package exports</span>
+        <span>@mivabyte/ui · installed package exports</span>
         <span>Multi-page component and state reference.</span>
       </footer>
     </div>

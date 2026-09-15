@@ -1,4 +1,4 @@
-import { Badge, Button, Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle, Switch } from "@mivama/ui";
+import { Badge, Button, Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle, Switch } from "@mivabyte/ui";
 import { BookOpen, Layers, Sparkles } from "lucide-react";
 
 import { PageIntro, Section } from "../_components/showcase";

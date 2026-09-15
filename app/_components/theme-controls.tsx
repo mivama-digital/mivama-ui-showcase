@@ -1,7 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { Label, NativeSelect } from "@mivama/ui";
+import { Label, NativeSelect } from "@mivabyte/ui";
 
 const themes = ["product", "editorial", "portal"] as const;
 const densities = ["comfortable", "compact"] as const;

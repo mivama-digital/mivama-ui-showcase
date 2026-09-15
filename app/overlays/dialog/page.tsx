@@ -32,7 +32,7 @@ import {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import {
   AlertTriangle,
   CalendarDays,
@@ -307,7 +307,7 @@ export default function DialogPage() {
                   <HoverCardTrigger asChild>
                     <Button variant="link" className="gap-1.5 p-0 text-sm font-semibold text-primary">
                       <Info className="size-4" />
-                      @mivama-digital
+                      @mivabyte
                     </Button>
                   </HoverCardTrigger>
                   <HoverCardContent className="w-80 p-4">
@@ -318,7 +318,7 @@ export default function DialogPage() {
                       </Avatar>
                       <div className="space-y-1.5 text-left">
                         <div className="flex items-center gap-1.5">
-                          <div className="text-sm font-semibold leading-none">@mivama-digital</div>
+                          <div className="text-sm font-semibold leading-none">@mivabyte</div>
                           <Badge variant="secondary" className="text-[10px] px-1.5 py-0 h-4 font-mono">Pro</Badge>
                         </div>
                         <p className="text-xs text-muted-foreground leading-relaxed">
@@ -340,4 +340,3 @@ export default function DialogPage() {
     </main>
   );
 }
-

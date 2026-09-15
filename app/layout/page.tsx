@@ -29,7 +29,7 @@ import {
   TooltipProvider,
   TooltipTrigger,
   useSidebar,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import { FileCode, Home, LayoutGrid, Search, Settings, Users } from "lucide-react";
 import Link from "next/link";
 

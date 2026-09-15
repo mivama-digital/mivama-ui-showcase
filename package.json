@@ -18,7 +18,7 @@
     "verify": "npm run lint && npm run typecheck && npm run check:ui-coverage && npm run doctor && npm run build && npm run test:e2e"
   },
   "dependencies": {
-    "@mivama/ui": "github:mivama-digital/ui#main",
+    "@mivabyte/ui": "github:mivabyte/ui#main",
     "lucide-react": "^0.511.0",
     "next": "16.2.12",
     "react": "19.2.4",

@@ -31,7 +31,7 @@ import {
   Switch,
   Textarea,
   Button,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import { Search } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 

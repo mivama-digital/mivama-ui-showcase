@@ -4,7 +4,7 @@ import {
   Alert, AlertDescription, AlertTitle, Button,
   Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle,
   Progress, Separator, Skeleton, Spinner, Toast, toast,
-} from "@mivama/ui";
+} from "@mivabyte/ui";
 import { CircleAlert, Info, Inbox } from "lucide-react";
 
 import { PageIntro, Panel, Section } from "../_components/showcase";
